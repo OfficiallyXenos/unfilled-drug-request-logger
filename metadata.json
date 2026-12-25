@@ -1,0 +1,6 @@
+{
+  "name": "Minarets Drug Request Logger",
+  "description": "Internal pharmacy drug request logger and procurement analytics tool for Minarets Pharmacy and Supermarket (Awotan and Alapata branches).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
